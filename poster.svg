@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B1A44"/>
+      <stop offset="0.55" stop-color="#1D1130"/>
+      <stop offset="1" stop-color="#120A1E"/>
+    </linearGradient>
+    <radialGradient id="glowO" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F0664A" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#F0664A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowV" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7A4DFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7A4DFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1420" cy="120" r="420" fill="url(#glowO)"/>
+  <circle cx="180" cy="820" r="380" fill="url(#glowV)"/>
+  <circle cx="1500" cy="780" r="260" fill="none" stroke="#F3EEE9" stroke-opacity="0.08" stroke-width="2"/>
+  <circle cx="1500" cy="780" r="180" fill="none" stroke="#F3EEE9" stroke-opacity="0.06" stroke-width="2"/>
+
+  <!-- Official Doppio logo, unaltered, dark-background variant (#3B2C56 -> #F3EEE9).
+       Same geometry as the kit SVG (viewBox 0 0 330 100), inlined so it renders at exact scale. -->
+  <g transform="translate(80,54) scale(0.92)">
+    <defs><clipPath id="y"><circle cx="42" cy="46" r="26"/></clipPath></defs>
+    <circle cx="42" cy="46" r="26" fill="#F3EEE9"/>
+    <circle cx="62" cy="58" r="22" fill="#F0664A"/>
+    <circle cx="62" cy="58" r="22" fill="#F4A47E" clip-path="url(#y)"/>
+    <text x="100" y="68" font-family="Outfit" font-weight="700" font-size="50" fill="#F3EEE9">Dop<tspan fill="#F0664A">p</tspan>io</text>
+  </g>
+
+  <!-- Top-right pill -->
+  <g>
+    <rect x="972" y="66" width="548" height="56" rx="28" fill="none" stroke="#F3EEE9" stroke-opacity="0.45" stroke-width="2"/>
+    <circle cx="1002" cy="94" r="7" fill="#F0664A"/>
+    <text x="1020" y="102" font-family="Outfit" font-weight="700" font-size="21" letter-spacing="1" fill="#F3EEE9">NO BOT JOINS &#183; AUDIO NEVER STORED</text>
+  </g>
+
+  <!-- Headline -->
+  <g font-family="Outfit" font-weight="700">
+    <text x="80" y="308" font-size="86" fill="#F3EEE9">Switch languages</text>
+    <text x="80" y="404" font-size="86" fill="#F3EEE9">mid-sentence.</text>
+    <text x="80" y="500" font-size="86" fill="#F3EEE9">Doppio still catches</text>
+    <text x="80" y="596" font-size="86" fill="#F0664A">every word.</text>
+  </g>
+
+  <!-- Live transcript card -->
+  <g>
+    <rect x="1000" y="238" width="520" height="392" rx="28" fill="#FFFFFF" fill-opacity="0.07" stroke="#F3EEE9" stroke-opacity="0.28" stroke-width="2"/>
+    <circle cx="1040" cy="282" r="8" fill="#F0664A"/>
+    <text x="1060" y="291" font-family="Outfit" font-weight="700" font-size="24" letter-spacing="4" fill="#F0664A">LIVE TRANSCRIPT</text>
+
+    <text x="1040" y="352" font-family="Outfit" font-weight="700" font-size="26" fill="#F3EEE9">Aisha &#183; 00:12</text>
+    <text x="1040" y="402" font-family="Noto Sans Bengali" font-weight="400" font-size="36" fill="#F3EEE9">আগামীকাল মিটিং হবে</text>
+    <text x="1040" y="440" font-family="Outfit" font-weight="400" font-size="26" fill="#F3EEE9" fill-opacity="0.65">&#8220;Tomorrow, we meet.&#8221; &#8212; transcribed live</text>
+
+    <line x1="1040" y1="472" x2="1480" y2="472" stroke="#F3EEE9" stroke-opacity="0.2" stroke-width="2"/>
+
+    <text x="1040" y="522" font-family="Outfit" font-weight="700" font-size="26" fill="#F3EEE9">Ravi &#183; 00:15</text>
+    <text x="1040" y="566" font-family="Outfit" font-weight="400" font-size="30" fill="#F3EEE9">Got it &#8212; and the summary lands</text>
+    <text x="1040" y="604" font-family="Outfit" font-weight="400" font-size="30" fill="#F3EEE9">right after the call.</text>
+  </g>
+
+  <!-- Facts row -->
+  <g font-family="Outfit" font-weight="700" font-size="29">
+    <circle cx="96" cy="688" r="14" fill="#F0664A"/>
+    <text x="96" y="697" font-size="20" fill="#120A1E" text-anchor="middle">&#10003;</text>
+    <text x="122" y="698" fill="#F3EEE9">60+ languages</text>
+    <circle cx="402" cy="688" r="14" fill="#F0664A"/>
+    <text x="402" y="697" font-size="20" fill="#120A1E" text-anchor="middle">&#10003;</text>
+    <text x="428" y="698" fill="#F3EEE9">Summary + action items instantly</text>
+    <circle cx="968" cy="688" r="14" fill="#F0664A"/>
+    <text x="968" y="697" font-size="20" fill="#120A1E" text-anchor="middle">&#10003;</text>
+    <text x="994" y="698" fill="#F3EEE9">Free 2 hrs/month, no card</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="80" y1="748" x2="1520" y2="748" stroke="#F3EEE9" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="80" y="818" font-family="Outfit" font-weight="700" font-size="40" fill="#F0664A">Try free: heydoppio.com</text>
+  <text x="1520" y="816" font-family="Outfit" font-weight="400" font-size="27" fill="#F3EEE9" fill-opacity="0.75" text-anchor="end">AI note taker for meetings, classes &amp; calls</text>
+</svg>
